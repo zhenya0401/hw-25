@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<title>block</title>
+<style>
+  .wrapper {
+    position: relative;
+    width: 500px;
+    height: 400px;
+    margin: 40px auto;
+  }
+
+  .box {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    opacity: 0.9;
+  }
+
+  .pink {
+    background: #ff8ab1;
+    top: 40px;
+    left: 150px;
+    z-index: 1;
+  }
+
+  .blue {
+    background: #90bcff;
+    top: 120px;
+    left: 220px;
+    z-index: 3;
+  }
+
+  .green {
+    background: #78ffa0;
+    top: 200px;
+    left: 300px;
+    z-index: 1;
+  }
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="box pink"></div>
+  <div class="box blue"></div>
+  <div class="box green"></div>
+</div>
+
+</body>
+</html>
